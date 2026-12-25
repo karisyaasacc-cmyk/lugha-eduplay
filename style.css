@@ -41,3 +41,60 @@ dialog{border:5px solid #6fbf3b;border-radius:26px;background:#fffdf0;text-align
   #bg::before { content: ""; position: absolute; inset: -20px; background: inherit; filter: blur(12px); }
   .scene { -webkit-mask-image: linear-gradient(transparent, #000 25%); mask-image: linear-gradient(transparent, #000 25%); }
 }
+/* ===== Tombol menu 3:4 dengan ikon ===== */
+:is(main > div > a.btn, main > a.btn:not(:first-child), dialog a.btn:not([href="#utama"]),
+    #levels, #tier, #m, #z, main > div + button, main > br + button) {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 135px;
+  aspect-ratio: 3 / 4;
+  margin: 8px;
+  padding: 10px;
+  vertical-align: top;
+  line-height: 1.25;
+}
+:is(main > div > a.btn, main > a.btn:not(:first-child), dialog a.btn:not([href="#utama"]),
+    #levels, #tier, #m, #z, main > div + button, main > br + button)::before {
+  content: var(--ikon, "⭐");
+  font-size: 2.8rem;
+}
+
+/* Agar tiga tingkatan muat berjajar di popup */
+dialog br { display: none; }
+dialog a.btn:not([href="#utama"]) { width: min(105px, 23vw); margin: 3px; padding: 6px; font-size: .85rem; }
+
+/* Ikon tiap menu */
+#levels { --ikon: "📚"; }
+[href="#pemula"] { --ikon: "🌱"; }
+[href="#menengah"] { --ikon: "🌿"; }
+[href="#lanjutan"] { --ikon: "🌳"; }
+[href="#join"] { --ikon: "🏫"; }
+[href="#worksheet"], [href*="lynk.id"] { --ikon: "📝"; }
+main > div + button, main > br + button { --ikon: "⏳"; }
+#tier, [href*="forms"] { --ikon: "✏️"; }
+[href="#hijaiyah"] { --ikon: "🔤"; }
+[href="#mufradat"] { --ikon: "🗂️"; }
+[href="#fiil"] { --ikon: "🏃"; }
+[href="#nahwu"] { --ikon: "🧩"; }
+[href="#sharaf"] { --ikon: "🔄"; }
+[href="#dhamir"] { --ikon: "👥"; }
+[href="#jumlah"] { --ikon: "🔢"; }
+[href="#lughawi"] { --ikon: "📋"; }
+[href="#istilahi"] { --ikon: "🔀"; }
+#m { --ikon: "🃏"; }
+#z { --ikon: "❓"; }
+
+/* Sub-menu Mufradat dan Fi'il */
+[href="#mufradat/Angka"] { --ikon: "🔢"; }
+[href="#mufradat/Sekolah"] { --ikon: "🎒"; }
+[href="#mufradat/Keluarga"] { --ikon: "👨‍👩‍👧"; }
+[href="#mufradat/Anggota Tubuh"] { --ikon: "✋"; }
+[href="#mufradat/Buah-buahan"] { --ikon: "🍎"; }
+[href="#mufradat/Sayuran"] { --ikon: "🥕"; }
+[href="#mufradat/Tempat Umum"] { --ikon: "🕌"; }
+[href="#fiil/Madhi"] { --ikon: "⏪"; }
+[href="#fiil/Mudhari'"] { --ikon: "▶️"; }
+[href="#fiil/Amr"] { --ikon: "📣"; }
