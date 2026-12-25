@@ -1,0 +1,27 @@
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:Roboto,'Noto Naskh Arabic',sans-serif;color:#23451f}
+#bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:center/cover}
+.scene{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:max(100vw,177.7vh);aspect-ratio:1672/941}
+@media(orientation:portrait){.scene{width:110vw}}
+.scene>*{position:absolute}.full{inset:0;background-size:100% 100%}
+.part{animation:bob 3s ease-in-out infinite alternate}
+@keyframes bob{to{transform:translateY(-.9%) scale(1.012)}}
+.fly{width:8px;height:8px;border-radius:50%;background:#fff59a;box-shadow:0 0 12px 5px #ffe94d;animation:fly 4s ease-in-out infinite alternate}
+@keyframes fly{to{transform:translate(30px,-40px);opacity:.25}}
+main{max-width:860px;margin:auto;padding:20px 14px 70px;text-align:center}
+h1{font-size:clamp(2.2rem,8vw,4.5rem);font-weight:900;margin:.3em 0;text-shadow:0 4px 0 #fff}
+h2{display:inline-block;background:#fffdf0;padding:8px 22px;border-radius:30px}
+button,.btn{font:700 1rem Roboto,'Noto Naskh Arabic',sans-serif;border:0;border-radius:18px;padding:12px 22px;margin:6px;background:#ff8a2a;color:#3a1c00;box-shadow:0 5px 0 #b95500;cursor:pointer;text-decoration:none;display:inline-block}
+button:active{transform:translateY(4px);box-shadow:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px;margin-top:14px}
+.card,.panel{background:#fffdf0ee;border-radius:20px;padding:12px;border:3px solid #6fbf3b}
+.card{margin:0;box-shadow:none;color:#23451f;font-weight:400}
+.ar{display:block;font:700 2.2rem 'Noto Naskh Arabic',serif;direction:rtl}.pic{font-size:2.4rem}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;direction:rtl;font:500 1.35rem 'Noto Naskh Arabic',serif}td,th{border:1px solid #6fbf3b;padding:6px 10px;white-space:nowrap}
+dialog{border:5px solid #6fbf3b;border-radius:26px;background:#fffdf0;text-align:center;max-width:min(420px,92vw);padding:24px}dialog::backdrop{background:#0b2b1a99}dialog button{display:block;width:100%;margin:12px 0}
+.kids img{height:min(38vh,42vw);margin:0 3vw;animation:hop 1.6s ease-in-out infinite alternate}.kids img+img{animation-delay:.8s}
+@keyframes hop{to{transform:translateY(-16px) rotate(2deg)}}
+#music{position:fixed;right:10px;bottom:10px}
+.bar{height:16px;background:#ddd;border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;transition:width .6s;background:repeating-linear-gradient(45deg,#4caf2f 0 12px,#8bd65a 12px 24px);background-size:34px 34px;animation:run 1s linear infinite}
+@keyframes run{to{background-position:34px 0}}
+.sel{outline:4px solid #ff8a2a}.done{opacity:.35;pointer-events:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
